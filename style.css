@@ -82,7 +82,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   content: "";
   position: absolute;
   inset: 0;
-  transform: translate(30px, 30px);
+  transform: translate(24px, 24px);
   background: var(--ash);
   border-radius: 999px 999px 6px 6px;
 }
@@ -94,7 +94,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   object-fit: cover;
   background: var(--cream);
   border-radius: 999px 999px 6px 6px;
-  border: 24px solid var(--indigo);
+  border: 16px solid var(--indigo);
 }
 
 h1 {
