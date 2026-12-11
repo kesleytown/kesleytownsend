@@ -94,7 +94,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   object-fit: cover;
   background: var(--cream);
   border-radius: 999px 999px 6px 6px;
-  border: 6px solid var(--indigo);
+  border: 16px solid var(--indigo);
 }
 
 h1 {
