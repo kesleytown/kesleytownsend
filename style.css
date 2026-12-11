@@ -39,7 +39,7 @@ a:focus-visible, .btn:focus-visible {
 .wrap { max-width: 1060px; margin: 0 auto; padding: 0 1.5rem; }
 
 /* ---------- Header ---------- */
-.site-header { border-bottom: 1px solid var(--ash); }
+.site-header { border-bottom: 3px solid var(--ash); }
 .site-header .wrap {
   display: flex;
   flex-wrap: wrap;
@@ -82,7 +82,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   content: "";
   position: absolute;
   inset: 0;
-  transform: translate(18px, 18px);
+  transform: translate(30px, 30px);
   background: var(--ash);
   border-radius: 999px 999px 6px 6px;
 }
@@ -94,7 +94,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   object-fit: cover;
   background: var(--cream);
   border-radius: 999px 999px 6px 6px;
-  border: 16px solid var(--indigo);
+  border: 24px solid var(--indigo);
 }
 
 h1 {
@@ -141,7 +141,7 @@ h2 {
   color: var(--indigo);
   margin: 3rem 0 1.1rem;
   padding-bottom: .4rem;
-  border-bottom: 1px solid var(--ash);
+  border-bottom: 3px solid var(--ash);
 }
 .page > h2:first-of-type { margin-top: 2rem; }
 h3 { font-size: 1.1rem; font-weight: 600; margin: 0; }
@@ -189,7 +189,9 @@ h3 { font-size: 1.1rem; font-weight: 600; margin: 0; }
 @media (max-width: 760px) {
   body { font-size: 1.06rem; }
   .hero { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 2.5rem; }
-  .portrait { max-width: 270px; margin-right: 18px; }
+  .portrait { max-width: 270px; margin-right: 22px; }
+  .portrait::before { transform: translate(22px, 22px); }
+  .portrait img { border-width: 14px; }
   nav ul { gap: 1.3rem; }
   .dated li { grid-template-columns: 1fr; gap: 0; }
 }
