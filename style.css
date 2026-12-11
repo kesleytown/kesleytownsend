@@ -75,15 +75,15 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   grid-template-columns: minmax(240px, 340px) 1fr;
   gap: 4.5rem;
   align-items: start;
-  padding: 4rem 0 3rem;
+  padding: 4rem 0 4.5rem;
 }
 .portrait { position: relative; width: 100%; max-width: 340px; }
 .portrait::before {
   content: "";
   position: absolute;
   inset: 0;
-  transform: translate(16px, 16px);
-  background: var(--apricot);
+  transform: translate(18px, 18px);
+  background: var(--ash);
   border-radius: 999px 999px 6px 6px;
 }
 .portrait img {
@@ -94,7 +94,7 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   object-fit: cover;
   background: var(--cream);
   border-radius: 999px 999px 6px 6px;
-  border: 1px solid var(--indigo);
+  border: 6px solid var(--indigo);
 }
 
 h1 {
@@ -108,12 +108,12 @@ h1 {
 .role {
   font-style: italic;
   color: var(--muted);
-  margin: 0 0 1.8rem;
+  margin: 0 0 .3rem;
   font-size: 1.15rem;
 }
 .hero p { margin: 0 0 1.1rem; max-width: 62ch; }
 
-.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 1.6rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 0; }
 .btn {
   display: inline-block;
   font-family: var(--text);
@@ -128,13 +128,7 @@ h1 {
 .btn-secondary { background: transparent; color: var(--cherry); }
 .btn-secondary:hover { border-color: var(--indigo); color: var(--indigo); }
 
-.contact { margin: 0; color: var(--muted); font-size: 1.02rem; }
-
-.education { padding: 0 0 3.5rem; }
-.education h2 { margin-top: 0; }
-.edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem 3rem; }
-.edu-grid h3 { margin: 0; font-size: 1.15rem; font-weight: 600; }
-.edu-grid p { margin: .15rem 0 0; color: var(--muted); font-size: 1.02rem; }
+.hero .contact { margin: 0 0 1.8rem; color: var(--muted); font-size: 1.02rem; }
 
 /* ---------- Inner pages ---------- */
 main.page { padding: 3rem 0 4rem; }
@@ -156,16 +150,15 @@ h3 { font-size: 1.1rem; font-weight: 600; margin: 0; }
   background: rgba(245, 214, 186, .45);
   border-left: 3px solid var(--cherry);
   padding: 1.1rem 1.4rem;
-  max-width: 70ch;
   margin: 0;
 }
 
-.entries { list-style: none; margin: 0; padding: 0; max-width: 75ch; }
+.entries { list-style: none; margin: 0; padding: 0; }
 .entries li { margin: 0 0 1.15rem; }
 .entries .status { display: block; font-style: italic; color: var(--muted); font-size: 1rem; }
 .entries .me { font-weight: 500; }
 
-.dated { list-style: none; margin: 0; padding: 0; max-width: 75ch; }
+.dated { list-style: none; margin: 0; padding: 0; }
 .dated li {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -175,10 +168,10 @@ h3 { font-size: 1.1rem; font-weight: 600; margin: 0; }
 }
 .dated .when { color: var(--muted); font-size: 1rem; white-space: nowrap; }
 
-.course { max-width: 75ch; margin: 0 0 1.4rem; }
+.course { margin: 0 0 1.4rem; }
 .course .meta { margin: 0; color: var(--muted); font-size: 1.02rem; }
 
-.note { color: var(--muted); font-style: italic; max-width: 70ch; }
+.note { color: var(--muted); font-style: italic; }
 
 /* ---------- CV ---------- */
 .cv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-bottom: 1.5rem; }
@@ -192,16 +185,11 @@ h3 { font-size: 1.1rem; font-weight: 600; margin: 0; }
 }
 .cv-fallback { padding: 2rem; }
 
-/* ---------- Footer ---------- */
-.site-footer { border-top: 1px solid var(--ash); padding: 1.6rem 0 2.2rem; color: var(--muted); font-size: .98rem; }
-.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
-.site-footer p { margin: 0; }
-
 /* ---------- Small screens ---------- */
 @media (max-width: 760px) {
   body { font-size: 1.06rem; }
   .hero { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 2.5rem; }
-  .portrait { max-width: 270px; margin-right: 16px; }
+  .portrait { max-width: 270px; margin-right: 18px; }
   nav ul { gap: 1.3rem; }
   .dated li { grid-template-columns: 1fr; gap: 0; }
 }
