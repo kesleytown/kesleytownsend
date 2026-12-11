@@ -82,9 +82,9 @@ nav a[aria-current="page"] { color: var(--indigo); border-bottom-color: var(--ch
   content: "";
   position: absolute;
   inset: 0;
-  transform: translate(24px, 24px);
+  transform: translate(20px, 20px);
   background: var(--ash);
-  border-radius: 999px 999px 6px 6px;
+  border-radius: 999px 999px 4px 4px;
 }
 .portrait img {
   position: relative;
